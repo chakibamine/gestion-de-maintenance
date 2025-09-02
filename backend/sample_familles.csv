@@ -1,0 +1,16 @@
+CODE_FAM,DESC_FAM,CATEGORIE,CRITICITE_DEFAUT,OBSERVATIONS
+CHAU,Chaudières et Chaudronnerie,Équipements Thermiques,3,Équipements de chauffage et chaudronnerie
+POMP,Pompes et Systèmes Hydrauliques,Équipements Mécaniques,2,Systèmes de pompage et hydraulique
+ECHG,Échangeurs de Chaleur,Équipements Thermiques,3,Transfert de chaleur
+COMP,Compresseurs et Systèmes Pneumatiques,Équipements Mécaniques,2,Systèmes de compression d'air
+FILT,Filtres et Systèmes de Filtration,Équipements de Traitement,2,Filtration et purification
+VENT,Ventilateurs et Systèmes de Ventilation,Équipements Mécaniques,2,Ventilation et aération
+TABL,Tables et Équipements de Travail,Équipements de Support,1,Support et travail
+TEST,Équipements de Test et Mesure,Équipements de Contrôle,4,Test et mesure
+CONV,Convoyeurs et Systèmes de Transport,Équipements Mécaniques,2,Transport de matériaux
+REFG,Systèmes de Refroidissement,Équipements Thermiques,3,Refroidissement et climatisation
+MOTE,Moteurs Électriques,Équipements Électriques,2,Moteurs et entraînements
+TRNS,Transformateurs et Équipements Électriques,Équipements Électriques,4,Distribution électrique
+TABE,Tableaux Électriques,Équipements Électriques,3,Distribution et protection électrique
+SECU,Systèmes de Sécurité,Équipements de Sécurité,4,Sécurité et protection
+MESU,Équipements de Mesure,Équipements de Contrôle,3,Mesure et instrumentation

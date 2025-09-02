@@ -1,0 +1,65 @@
+Code zone,Description de la zone,Responsable,Localisation,Criticité,Observations
+ACDI,Pyrrhotine Acide | Atelier Chaudière,Ahmed Alami,Zone Industrielle A,2,CTT GUEMASSA - Acide
+ACVI,Pyrrhotine Acide | Atelier Conversion,Fatima Benjelloun,Zone Industrielle A,2,CTT GUEMASSA - Acide
+ADEM,Pyrrhotine Acide | Atelier Déminéralisation,Karim Tazi,Zone Industrielle A,2,CTT GUEMASSA - Acide
+AFOU,Pyrrhotine Acide | Atelier Four,Nadia El Fassi,Zone Industrielle A,3,CTT GUEMASSA - Acide
+AMEC,Pyrrhotine Acide | Atelier Mécanique,Omar Bennani,Zone Industrielle A,2,CTT GUEMASSA - Acide
+AMPR,Pyrrhotine Acide | Atelier Matière Première,Layla Cherkaoui,Zone Industrielle A,2,CTT GUEMASSA - Acide
+APHU,Pyrrhotine Acide | Atelier Purification Humide,Youssef Idrissi,Zone Industrielle A,2,CTT GUEMASSA - Acide
+APSE,Pyrrhotine Acide | Atelier Purification Sèche,Amina Benslimane,Zone Industrielle A,2,CTT GUEMASSA - Acide
+ARIN,Pyrrhotine Acide | Atelier Réseau Incendie,Hassan El Ouazzani,Zone Industrielle A,4,CTT GUEMASSA - Acide
+AROF,Pyrrhotine Acide | Atelier Refroidissement Oxyde de Fer,Sara Mernissi,Zone Industrielle A,2,CTT GUEMASSA - Acide
+ASAB,Pyrrhotine Acide | Atelier Séchage & Absorption,Mehdi Benkirane,Zone Industrielle A,2,CTT GUEMASSA - Acide
+BCON,Base Concentrée | Atelier Concentration,Rachid El Fassi,Zone Industrielle B,2,CTT GUEMASSA - Base
+BEXT,Base Concentrée | Atelier Extraction,Leila Alaoui,Zone Industrielle B,2,CTT GUEMASSA - Base
+BFIL,Base Concentrée | Atelier Filtration,Adil Tazi,Zone Industrielle B,2,CTT GUEMASSA - Base
+BSEP,Base Concentrée | Atelier Séparation,Samira Bennani,Zone Industrielle B,2,CTT GUEMASSA - Base
+BDRY,Base Concentrée | Atelier Séchage,Amir Cherkaoui,Zone Industrielle B,2,CTT GUEMASSA - Base
+CCON,Concentré | Atelier Concentration Finale,Naima El Ouazzani,Zone Industrielle C,3,CTT GUEMASSA - Concentré
+CFIL,Concentré | Atelier Filtration Avancée,Khalid Benslimane,Zone Industrielle C,2,CTT GUEMASSA - Concentré
+CSEP,Concentré | Atelier Séparation Magnétique,Yasmina Idrissi,Zone Industrielle C,2,CTT GUEMASSA - Concentré
+CDRY,Concentré | Atelier Séchage Final,Marouane Mernissi,Zone Industrielle C,2,CTT GUEMASSA - Concentré
+CSTO,Concentré | Atelier Stockage,Salma Benkirane,Zone Industrielle C,1,CTT GUEMASSA - Concentré
+MECH,Maintenance Mécanique | Atelier Principal,Abdelkader Alami,Zone Maintenance,2,CTT GUEMASSA - Maintenance
+MELC,Maintenance Électrique | Atelier Principal,Hanane Benjelloun,Zone Maintenance,3,CTT GUEMASSA - Maintenance
+MINST,Maintenance Instrumentation | Atelier Principal,Imad Tazi,Zone Maintenance,2,CTT GUEMASSA - Maintenance
+MHYD,Maintenance Hydraulique | Atelier Principal,Nouha El Fassi,Zone Maintenance,2,CTT GUEMASSA - Maintenance
+MPNE,Maintenance Pneumatique | Atelier Principal,Tarik Bennani,Zone Maintenance,2,CTT GUEMASSA - Maintenance
+MELC1,Maintenance Électrique | Zone 1,Asmae Cherkaoui,Zone Maintenance A,2,CTT GUEMASSA - Maintenance
+MELC2,Maintenance Électrique | Zone 2,Anas Idrissi,Zone Maintenance A,2,CTT GUEMASSA - Maintenance
+MELC3,Maintenance Électrique | Zone 3,Soukaina Benslimane,Zone Maintenance A,2,CTT GUEMASSA - Maintenance
+MECH1,Maintenance Mécanique | Zone 1,Reda Mernissi,Zone Maintenance B,2,CTT GUEMASSA - Maintenance
+MECH2,Maintenance Mécanique | Zone 2,Hajar Benkirane,Zone Maintenance B,2,CTT GUEMASSA - Maintenance
+MECH3,Maintenance Mécanique | Zone 3,Amine Alami,Zone Maintenance B,2,CTT GUEMASSA - Maintenance
+QUAL,Contrôle Qualité | Laboratoire Principal,Aicha Benjelloun,Zone Qualité,2,CTT GUEMASSA - Qualité
+QLAB1,Contrôle Qualité | Laboratoire 1,Mohammed Tazi,Zone Qualité A,2,CTT GUEMASSA - Qualité
+QLAB2,Contrôle Qualité | Laboratoire 2,Fatima Zahra El Fassi,Zone Qualité A,2,CTT GUEMASSA - Qualité
+QLAB3,Contrôle Qualité | Laboratoire 3,Omar Bennani,Zone Qualité A,2,CTT GUEMASSA - Qualité
+QLAB4,Contrôle Qualité | Laboratoire 4,Layla Cherkaoui,Zone Qualité A,2,CTT GUEMASSA - Qualité
+QLAB5,Contrôle Qualité | Laboratoire 5,Youssef Idrissi,Zone Qualité A,2,CTT GUEMASSA - Qualité
+STOCK,Stockage Matières | Zone Principale,Nadia Benslimane,Zone Stockage,1,CTT GUEMASSA - Stockage
+STK1,Stockage Matières | Zone 1,Ahmed Mernissi,Zone Stockage A,1,CTT GUEMASSA - Stockage
+STK2,Stockage Matières | Zone 2,Karim Benkirane,Zone Stockage A,1,CTT GUEMASSA - Stockage
+STK3,Stockage Matières | Zone 3,Sara Alami,Zone Stockage A,1,CTT GUEMASSA - Stockage
+STK4,Stockage Matières | Zone 4,Mehdi Benjelloun,Zone Stockage A,1,CTT GUEMASSA - Stockage
+STK5,Stockage Matières | Zone 5,Rachid Tazi,Zone Stockage A,1,CTT GUEMASSA - Stockage
+UTIL,Utilitaires | Zone Principale,Leila El Fassi,Zone Utilitaires,2,CTT GUEMASSA - Utilitaires
+UELC,Utilitaires | Électrique,Adil Bennani,Zone Utilitaires A,2,CTT GUEMASSA - Utilitaires
+UHYD,Utilitaires | Hydraulique,Samira Cherkaoui,Zone Utilitaires A,2,CTT GUEMASSA - Utilitaires
+UPNE,Utilitaires | Pneumatique,Amir Idrissi,Zone Utilitaires A,2,CTT GUEMASSA - Utilitaires
+UCHL,Utilitaires | Chauffage,Anas Benslimane,Zone Utilitaires A,2,CTT GUEMASSA - Utilitaires
+UCLM,Utilitaires | Climatisation,Soukaina Mernissi,Zone Utilitaires A,2,CTT GUEMASSA - Utilitaires
+SECU,Sécurité | Zone Principale,Reda Benkirane,Zone Sécurité,4,CTT GUEMASSA - Sécurité
+SINC,Sécurité | Incendie,Hajar Alami,Zone Sécurité A,4,CTT GUEMASSA - Sécurité
+SACC,Sécurité | Accès,Amine Benjelloun,Zone Sécurité A,3,CTT GUEMASSA - Sécurité
+SURV,Sécurité | Surveillance,Aicha Tazi,Zone Sécurité A,3,CTT GUEMASSA - Sécurité
+SALM,Sécurité | Alarme,Mohammed El Fassi,Zone Sécurité A,4,CTT GUEMASSA - Sécurité
+ADMIN,Administration | Bâtiment Principal,Fatima Zahra Bennani,Zone Administration,1,CTT GUEMASSA - Administration
+ABUR,Administration | Bureau Ressources Humaines,Omar Cherkaoui,Zone Administration A,1,CTT GUEMASSA - Administration
+ACOM,Administration | Bureau Commercial,Layla Idrissi,Zone Administration A,1,CTT GUEMASSA - Administration
+AFIN,Administration | Bureau Financier,Youssef Benslimane,Zone Administration A,1,CTT GUEMASSA - Administration
+ATEC,Administration | Bureau Technique,Nadia Mernissi,Zone Administration A,1,CTT GUEMASSA - Administration
+TRANSP,Transport | Zone Principale,Karim Benkirane,Zone Transport,2,CTT GUEMASSA - Transport
+TCHAU,Transport | Chauffeurs,Mehdi Alami,Zone Transport A,2,CTT GUEMASSA - Transport
+TMAIN,Transport | Maintenance Véhicules,Rachid Benjelloun,Zone Transport A,2,CTT GUEMASSA - Transport
+TSTO,Transport | Stockage Pièces,Leila Tazi,Zone Transport A,1,CTT GUEMASSA - Transport

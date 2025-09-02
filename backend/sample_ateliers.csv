@@ -1,0 +1,86 @@
+Code atelier,Description atelier,Code zone,Responsable,Capacité,Observations
+AT001,Atelier Chaudière Principal,ACDI,Ahmed Alami,1000,Atelier principal pour traitement acide
+AT002,Atelier Chaudière Secondaire,ACDI,Ahmed Alami,500,Atelier de secours
+AT003,Atelier Conversion Primaire,ACVI,Fatima Benjelloun,800,Conversion acide primaire
+AT004,Atelier Conversion Secondaire,ACVI,Fatima Benjelloun,600,Conversion acide secondaire
+AT005,Atelier Déminéralisation 1,ADEM,Karim Tazi,400,Déminéralisation eau
+AT006,Atelier Déminéralisation 2,ADEM,Karim Tazi,400,Déminéralisation eau
+AT007,Atelier Four Principal,AFOU,Nadia El Fassi,1200,Four haute température
+AT008,Atelier Four Secondaire,AFOU,Nadia El Fassi,800,Four de secours
+AT009,Atelier Mécanique Général,AMEC,Omar Bennani,0,Maintenance mécanique générale
+AT010,Atelier Mécanique Spécialisé,AMEC,Omar Bennani,0,Maintenance mécanique spécialisée
+AT011,Atelier Matière Première 1,AMPR,Layla Cherkaoui,600,Traitement matières premières
+AT012,Atelier Matière Première 2,AMPR,Layla Cherkaoui,600,Traitement matières premières
+AT013,Atelier Purification Humide 1,APHU,Youssef Idrissi,500,Purification par voie humide
+AT014,Atelier Purification Humide 2,APHU,Youssef Idrissi,500,Purification par voie humide
+AT015,Atelier Purification Sèche 1,APSE,Amina Benslimane,400,Purification par voie sèche
+AT016,Atelier Purification Sèche 2,APSE,Amina Benslimane,400,Purification par voie sèche
+AT017,Atelier Réseau Incendie Principal,ARIN,Hassan El Ouazzani,0,Réseau incendie principal
+AT018,Atelier Réseau Incendie Secondaire,ARIN,Hassan El Ouazzani,0,Réseau incendie secondaire
+AT019,Atelier Refroidissement Oxyde 1,AROF,Sara Mernissi,300,Refroidissement oxyde de fer
+AT020,Atelier Refroidissement Oxyde 2,AROF,Sara Mernissi,300,Refroidissement oxyde de fer
+AT021,Atelier Séchage Absorption 1,ASAB,Mehdi Benkirane,400,Séchage et absorption
+AT022,Atelier Séchage Absorption 2,ASAB,Mehdi Benkirane,400,Séchage et absorption
+AT023,Atelier Concentration Base 1,BCON,Rachid El Fassi,600,Concentration base
+AT024,Atelier Concentration Base 2,BCON,Rachid El Fassi,600,Concentration base
+AT025,Atelier Extraction Base 1,BEXT,Leila Alaoui,500,Extraction base
+AT026,Atelier Extraction Base 2,BEXT,Leila Alaoui,500,Extraction base
+AT027,Atelier Filtration Base 1,BFIL,Adil Tazi,400,Filtration base
+AT028,Atelier Filtration Base 2,BFIL,Adil Tazi,400,Filtration base
+AT029,Atelier Séparation Base 1,BSEP,Samira Bennani,350,Séparation base
+AT030,Atelier Séparation Base 2,BSEP,Samira Bennani,350,Séparation base
+AT031,Atelier Séchage Base 1,BDRY,Amir Cherkaoui,300,Séchage base
+AT032,Atelier Séchage Base 2,BDRY,Amir Cherkaoui,300,Séchage base
+AT033,Atelier Concentration Finale 1,CCON,Naima El Ouazzani,800,Concentration finale
+AT034,Atelier Concentration Finale 2,CCON,Naima El Ouazzani,800,Concentration finale
+AT035,Atelier Filtration Avancée 1,CFIL,Khalid Benslimane,600,Filtration avancée
+AT036,Atelier Filtration Avancée 2,CFIL,Khalid Benslimane,600,Filtration avancée
+AT037,Atelier Séparation Magnétique 1,CSEP,Yasmina Idrissi,500,Séparation magnétique
+AT038,Atelier Séparation Magnétique 2,CSEP,Yasmina Idrissi,500,Séparation magnétique
+AT039,Atelier Séchage Final 1,CDRY,Marouane Mernissi,400,Séchage final
+AT040,Atelier Séchage Final 2,CDRY,Marouane Mernissi,400,Séchage final
+AT041,Atelier Stockage Concentré 1,CSTO,Salma Benkirane,1000,Stockage concentré
+AT042,Atelier Stockage Concentré 2,CSTO,Salma Benkirane,1000,Stockage concentré
+AT043,Atelier Maintenance Mécanique Principal,MECH,Abdelkader Alami,0,Maintenance mécanique principale
+AT044,Atelier Maintenance Mécanique Zone 1,MECH1,Reda Mernissi,0,Maintenance mécanique zone 1
+AT045,Atelier Maintenance Mécanique Zone 2,MECH2,Hajar Benkirane,0,Maintenance mécanique zone 2
+AT046,Atelier Maintenance Mécanique Zone 3,MECH3,Amine Alami,0,Maintenance mécanique zone 3
+AT047,Atelier Maintenance Électrique Principal,MELC,Hanane Benjelloun,0,Maintenance électrique principale
+AT048,Atelier Maintenance Électrique Zone 1,MELC1,Asmae Cherkaoui,0,Maintenance électrique zone 1
+AT049,Atelier Maintenance Électrique Zone 2,MELC2,Anas Idrissi,0,Maintenance électrique zone 2
+AT050,Atelier Maintenance Électrique Zone 3,MELC3,Soukaina Benslimane,0,Maintenance électrique zone 3
+AT051,Atelier Maintenance Instrumentation,MINST,Imad Tazi,0,Maintenance instrumentation
+AT052,Atelier Maintenance Hydraulique,MHYD,Nouha El Fassi,0,Maintenance hydraulique
+AT053,Atelier Maintenance Pneumatique,MPNE,Tarik Bennani,0,Maintenance pneumatique
+AT054,Laboratoire Qualité Principal,QUAL,Aicha Benjelloun,0,Contrôle qualité principal
+AT055,Laboratoire Qualité 1,QLAB1,Mohammed Tazi,0,Contrôle qualité labo 1
+AT056,Laboratoire Qualité 2,QLAB2,Fatima Zahra El Fassi,0,Contrôle qualité labo 2
+AT057,Laboratoire Qualité 3,QLAB3,Omar Bennani,0,Contrôle qualité labo 3
+AT058,Laboratoire Qualité 4,QLAB4,Layla Cherkaoui,0,Contrôle qualité labo 4
+AT059,Laboratoire Qualité 5,QLAB5,Youssef Idrissi,0,Contrôle qualité labo 5
+AT060,Zone Stockage Principal,STOCK,Nadia Benslimane,5000,Stockage principal matières
+AT061,Zone Stockage 1,STK1,Ahmed Mernissi,1000,Stockage zone 1
+AT062,Zone Stockage 2,STK2,Karim Benkirane,1000,Stockage zone 2
+AT063,Zone Stockage 3,STK3,Sara Alami,1000,Stockage zone 3
+AT064,Zone Stockage 4,STK4,Mehdi Benjelloun,1000,Stockage zone 4
+AT065,Zone Stockage 5,STK5,Rachid Tazi,1000,Stockage zone 5
+AT066,Zone Utilitaires Principal,UTIL,Leila El Fassi,0,Utilitaires principal
+AT067,Atelier Utilitaires Électriques,UELC,Adil Bennani,0,Utilitaires électriques
+AT068,Atelier Utilitaires Hydrauliques,UHYD,Samira Cherkaoui,0,Utilitaires hydrauliques
+AT069,Atelier Utilitaires Pneumatiques,UPNE,Amir Idrissi,0,Utilitaires pneumatiques
+AT070,Atelier Utilitaires Chauffage,UCHL,Anas Benslimane,0,Utilitaires chauffage
+AT071,Atelier Utilitaires Climatisation,UCLM,Soukaina Mernissi,0,Utilitaires climatisation
+AT072,Zone Sécurité Principal,SECU,Reda Benkirane,0,Sécurité principal
+AT073,Atelier Sécurité Incendie,SINC,Hajar Alami,0,Sécurité incendie
+AT074,Atelier Sécurité Accès,SACC,Amine Benjelloun,0,Sécurité accès
+AT075,Atelier Sécurité Surveillance,SURV,Aicha Tazi,0,Sécurité surveillance
+AT076,Atelier Sécurité Alarme,SALM,Mohammed El Fassi,0,Sécurité alarme
+AT077,Bâtiment Administration Principal,ADMIN,Fatima Zahra Bennani,0,Administration principal
+AT078,Bureau RH,ABUR,Omar Cherkaoui,0,Bureau ressources humaines
+AT079,Bureau Commercial,ACOM,Layla Idrissi,0,Bureau commercial
+AT080,Bureau Financier,AFIN,Youssef Benslimane,0,Bureau financier
+AT081,Bureau Technique,ATEC,Nadia Mernissi,0,Bureau technique
+AT082,Zone Transport Principal,TRANSP,Karim Benkirane,0,Transport principal
+AT083,Atelier Transport Chauffeurs,TCHAU,Mehdi Alami,0,Transport chauffeurs
+AT084,Atelier Transport Maintenance,TMAIN,Rachid Benjelloun,0,Transport maintenance
+AT085,Atelier Transport Stockage,TSTO,Leila Tazi,0,Transport stockage

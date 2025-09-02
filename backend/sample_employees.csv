@@ -1,0 +1,14 @@
+MATRICULE,MAT_RH,DESC_EMP,DATE_EMBAUCHE,DATE_FIN,RESSOURCE,STATU
+EMP001,RH001,Jean Dupont - Mécanicien,01/01/2020,,interne,true
+EMP002,RH002,Marie Martin - Électricienne,15/03/2019,,interne,true
+EMP003,RH003,Pierre Durand - Technicien,01/06/2021,,interne,true
+EMP004,RH004,Anne Moreau - Ingénieur,01/09/2018,,interne,true
+EMP005,RH005,Luc Bernard - Opérateur,01/01/2022,,interne,true
+EMP006,RH006,Sophie Leroy - Contremaître,01/03/2017,,interne,true
+EMP007,RH007,Paul Dubois - Technicien,01/01/2023,,interne,true
+EMP008,RH008,Julie Roux - Mécanicienne,15/06/2020,,interne,true
+EMP009,RH009,Marc Simon - Électricien,01/01/2021,,interne,true
+EMP010,RH010,Lisa Petit - Ingénieure,01/12/2019,,interne,true
+EXT001,EXT001,Consultant Externe A,01/01/2023,,externe,true
+EXT002,EXT002,Consultant Externe B,01/02/2023,,externe,true
+EXT003,EXT003,Consultant Externe C,01/03/2023,,externe,false

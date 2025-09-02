@@ -1,0 +1,11 @@
+MATRICULE,CODE_INTER,DATE_DEBUT,DATE_FIN,HEURES_TRAVAILLEES,COUT_HORAIRE,OBSERVATIONS,STATU
+EMP001,INT001,01/01/2024,01/01/2024,8,25.50,Maintenance préventive - Filtres à air,true
+EMP002,INT002,15/01/2024,15/01/2024,6,30.00,Réparation système hydraulique,true
+EMP003,INT003,01/02/2024,01/02/2024,4,28.75,Remplacement filtres à air,true
+EMP004,INT004,01/03/2024,01/03/2024,7,32.00,Calibration système électrique,true
+EMP005,INT005,01/04/2024,01/04/2024,5,27.50,Maintenance préventive trimestrielle,true
+EMP006,INT006,15/04/2024,15/04/2024,10,35.00,Réparation transmission majeure,true
+EMP007,INT007,01/05/2024,01/05/2024,6,29.50,Installation nouveau système,true
+EMP008,INT008,01/06/2024,01/06/2024,4,26.00,Maintenance équipements de sécurité,true
+EMP009,INT009,15/06/2024,15/06/2024,8,31.25,Réparation système de refroidissement,true
+EMP010,INT010,01/07/2024,01/07/2024,3,24.00,Maintenance préventive annuelle,true

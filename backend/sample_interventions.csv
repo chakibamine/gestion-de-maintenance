@@ -1,0 +1,11 @@
+CODE_INTER,DESC_INTER,TYPE_INTER,NIVEAU_DIFFICULTE,DUREE_PREVUE,COUT_PREVU,PROCEDURE,PIECES_NECESSAIRES,OBSERVATIONS
+INT001,Remplacement des filtres à air,P,2,120,45.50,Retirer l'ancien filtre et installer le nouveau,Filtre à air,Maintenance préventive mensuelle
+INT002,Réparation du système de freinage,C,3,240,180.00,Démonter et inspecter les freins,Kit de freins,Intervention corrective urgente
+INT003,Calibration du système d'injection,U,4,180,320.00,Utiliser l'équipement de calibration,Calibrateur,Problème de performance détecté
+INT004,Modification du système d'éclairage,M,2,90,75.00,Installer de nouveaux projecteurs LED,Projecteurs LED,Amélioration de l'éclairage
+INT005,Maintenance préventive du moteur,P,1,60,25.00,Vérifier les niveaux et nettoyer,Kit de nettoyage,Maintenance de routine
+INT006,Réparation de la transmission,C,3,300,450.00,Démonter et réparer la transmission,Kit de réparation,Transmission défaillante
+INT007,Remplacement des roues,U,2,90,120.00,Retirer les anciennes roues et installer les nouvelles,Roues complètes,Usure excessive détectée
+INT008,Installation d'un nouveau système de sécurité,M,3,150,280.00,Installer les capteurs et configurer,Système de sécurité,Amélioration de la sécurité
+INT009,Maintenance des équipements hydrauliques,P,2,120,85.00,Vérifier les niveaux et tester le système,Kit de maintenance,Maintenance préventive
+INT010,Réparation du système électrique,C,4,240,380.00,Diagnostiquer et réparer les circuits,Kit de réparation électrique,Problème électrique majeur

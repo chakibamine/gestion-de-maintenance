@@ -1,0 +1,235 @@
+{
+	"info": {
+		"_postman_id": "auto-ecole-api-collection",
+		"name": "AutoEcole API",
+		"description": "Complete API collection for AutoEcole management with VIP and subscription features",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "AutoEcole CRUD",
+			"item": [
+				{
+					"name": "Get All Auto Ecoles",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Auto Ecole",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nom\": \"Auto Ecole Test\",\n    \"a_nom\": \"Test Driving School\",\n    \"ville\": \"Rabat\",\n    \"a_ville\": \"Rabat\",\n    \"address\": \"456 Avenue Hassan II, Rabat\",\n    \"a_address\": \"456 Hassan II Avenue, Rabat\",\n    \"email\": \"test@autoecole-test.ma\",\n    \"tel\": \"+212 5 37 123 456\",\n    \"fax\": \"+212 5 37 123 457\",\n    \"patente\": \"RB789012\",\n    \"ice\": \"987654321098765\",\n    \"cnsn\": \"0987654321\",\n    \"n_registre_de_commerce\": \"RB87654321\",\n    \"isVip\": false,\n    \"DateFinAbonnement\": \"2025-12-31\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Auto Ecole by ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles/1",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Auto Ecole",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nom\": \"Auto Ecole Updated\",\n    \"isVip\": true,\n    \"DateFinAbonnement\": \"2026-12-31\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles/1",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Auto Ecole",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles/1",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "VIP & Subscription Features",
+			"item": [
+				{
+					"name": "Get VIP Auto Ecoles",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles-vip",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles-vip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Active Subscriptions",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles-active-subscriptions",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles-active-subscriptions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Expired Subscriptions",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{access_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/auto-ecoles-expired-subscriptions",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"api",
+								"auto-ecoles-expired-subscriptions"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8000",
+			"type": "string"
+		},
+		{
+			"key": "access_token",
+			"value": "your_jwt_token_here",
+			"type": "string"
+		}
+	]
+}
